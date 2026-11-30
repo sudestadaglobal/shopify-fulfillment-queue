@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T10:38:56.488Z",
+  "generatedAt": "2026-11-30T23:44:08.936Z",
   "summary": {
-    "totalUnfulfilled": 5,
+    "totalUnfulfilled": 8,
     "canFulfill": 0,
-    "blocked": 5
+    "blocked": 8
   },
   "fulfillableOrders": [],
   "blockedOrders": [
@@ -286,6 +286,51 @@
       "reasons": [
         {
           "product": "Nintendo The Legend of Zelda Link Hylian Shield",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
+    },
+    {
+      "id": 12862819696984,
+      "name": "#4493",
+      "customerName": "ROBERT O'HARA",
+      "createdAt": "2026-11-30T15:44:43+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "Samsung Galaxy Buds3 FE",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
+    },
+    {
+      "id": 12862860460376,
+      "name": "#4494",
+      "customerName": "keenan hollingsworth",
+      "createdAt": "2026-11-30T15:55:58+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "Apple Watch Series 12 Light Gold",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
+    },
+    {
+      "id": 12863542427992,
+      "name": "#4495",
+      "customerName": "Julian Mayerl",
+      "createdAt": "2026-11-30T18:57:21+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "Elgato Facecam 4K Black Webcam",
           "reason": "Insufficient stock",
           "stock": 0,
           "needed": 1
@@ -603,6 +648,30 @@
         "product": "Nintendo The Legend of Zelda Link Hylian Shield",
         "productId": 16279444554072,
         "variantId": 59275735695704,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Samsung Galaxy Buds3 FE",
+        "productId": 16284905374040,
+        "variantId": 59299414311256,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Apple Watch Series 12 Light Gold",
+        "productId": 16284975563096,
+        "variantId": 59299718234456,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Elgato Facecam 4K Black Webcam",
+        "productId": 16285354688856,
+        "variantId": 59303224050008,
         "onHand": 0,
         "committed": 1,
         "demand": 1
@@ -993,6 +1062,36 @@
         "product": "Nintendo The Legend of Zelda Link Hylian Shield",
         "productId": 16279444554072,
         "variantId": 59275735695704,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Samsung Galaxy Buds3 FE",
+        "productId": 16284905374040,
+        "variantId": 59299414311256,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Apple Watch Series 12 Light Gold",
+        "productId": 16284975563096,
+        "variantId": 59299718234456,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Elgato Facecam 4K Black Webcam",
+        "productId": 16285354688856,
+        "variantId": 59303224050008,
         "onHand": 0,
         "committed": 1,
         "incoming": 0,
