@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T21:18:40.172Z",
+  "generatedAt": "2026-12-07T02:47:30.153Z",
   "summary": {
-    "totalUnfulfilled": 6,
+    "totalUnfulfilled": 9,
     "canFulfill": 0,
-    "blocked": 6
+    "blocked": 9
   },
   "fulfillableOrders": [],
   "blockedOrders": [
@@ -96,6 +96,51 @@
           "needed": 2
         }
       ]
+    },
+    {
+      "id": 12885250900312,
+      "name": "#4497",
+      "customerName": "Tijs Vanden Berghe",
+      "createdAt": "2026-12-07T02:03:06+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "SteelSeries QcK Performance - Speed Mousepad",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
+    },
+    {
+      "id": 12885268300120,
+      "name": "#4498",
+      "customerName": "Dean Zipp",
+      "createdAt": "2026-12-07T02:09:05+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "Corsair VOID MAX Wireless v2 Headset",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
+    },
+    {
+      "id": 12885284553048,
+      "name": "#4499",
+      "customerName": "Mia Mückter",
+      "createdAt": "2026-12-07T02:17:05+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "Apple iPhone 18 Pro Black 1TB",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
     }
   ],
   "stockAlerts": {
@@ -147,6 +192,30 @@
         "onHand": 0,
         "committed": 2,
         "demand": 2
+      },
+      {
+        "product": "SteelSeries QcK Performance - Speed Mousepad",
+        "productId": 15624755183960,
+        "variantId": 56783057846616,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Corsair VOID MAX Wireless v2 Headset",
+        "productId": 15572758135128,
+        "variantId": 56576367395160,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Apple iPhone 18 Pro Black 1TB",
+        "productId": 16305939022168,
+        "variantId": 59391622873432,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
       }
     ],
     "demandExceedsStock": [
@@ -204,6 +273,36 @@
         "product": "Elgato Facecam 4K Black Webcam",
         "productId": 16285354688856,
         "variantId": 59303224050008,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "SteelSeries QcK Performance - Speed Mousepad",
+        "productId": 15624755183960,
+        "variantId": 56783057846616,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Corsair VOID MAX Wireless v2 Headset",
+        "productId": 15572758135128,
+        "variantId": 56576367395160,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Apple iPhone 18 Pro Black 1TB",
+        "productId": 16305939022168,
+        "variantId": 59391622873432,
         "onHand": 0,
         "committed": 1,
         "incoming": 0,
