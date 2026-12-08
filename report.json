@@ -1,27 +1,12 @@
 {
-  "generatedAt": "2026-12-07T12:56:01.715Z",
+  "generatedAt": "2026-12-08T02:53:02.353Z",
   "summary": {
-    "totalUnfulfilled": 9,
+    "totalUnfulfilled": 8,
     "canFulfill": 0,
-    "blocked": 9
+    "blocked": 8
   },
   "fulfillableOrders": [],
   "blockedOrders": [
-    {
-      "id": 12681174188376,
-      "name": "#4474",
-      "customerName": "Johannes Jänkälä",
-      "createdAt": "2026-10-08T16:32:00+02:00",
-      "itemCount": 1,
-      "reasons": [
-        {
-          "product": "Samsung  Galaxy Fit3 Dark Gray Fitness Tracker",
-          "reason": "Insufficient stock",
-          "stock": 0,
-          "needed": 1
-        }
-      ]
-    },
     {
       "id": 12848595140952,
       "name": "#4492",
@@ -146,14 +131,6 @@
   "stockAlerts": {
     "lowStock": [
       {
-        "product": "Samsung  Galaxy Fit3 Dark Gray Fitness Tracker",
-        "productId": 15731088589144,
-        "variantId": 57191832191320,
-        "onHand": 0,
-        "committed": 1,
-        "demand": 1
-      },
-      {
         "product": "Nintendo The Legend of Zelda Link Hylian Shield",
         "productId": 16279444554072,
         "variantId": 59275735695704,
@@ -228,16 +205,6 @@
         "incoming": 0,
         "available": -2,
         "shortfall": 2
-      },
-      {
-        "product": "Samsung  Galaxy Fit3 Dark Gray Fitness Tracker",
-        "productId": 15731088589144,
-        "variantId": 57191832191320,
-        "onHand": 0,
-        "committed": 1,
-        "incoming": 0,
-        "available": -1,
-        "shortfall": 1
       },
       {
         "product": "Nintendo The Legend of Zelda Link Hylian Shield",
