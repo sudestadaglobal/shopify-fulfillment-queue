@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T14:04:58.070Z",
+  "generatedAt": "2026-12-09T00:43:51.208Z",
   "summary": {
-    "totalUnfulfilled": 8,
+    "totalUnfulfilled": 10,
     "canFulfill": 0,
-    "blocked": 8
+    "blocked": 10
   },
   "fulfillableOrders": [],
   "blockedOrders": [
@@ -126,6 +126,36 @@
           "needed": 1
         }
       ]
+    },
+    {
+      "id": 12889967657304,
+      "name": "#4500",
+      "customerName": "oliver åkervall",
+      "createdAt": "2026-12-08T16:34:16+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "Samsung Galaxy Buds3 FE True Wireless Earbuds",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
+    },
+    {
+      "id": 12891178926424,
+      "name": "#4501",
+      "customerName": "Selim Seh",
+      "createdAt": "2026-12-08T23:47:55+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "Nintendo Switch 2",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
     }
   ],
   "stockAlerts": {
@@ -190,6 +220,22 @@
         "product": "Apple iPhone 18 Pro Black 1TB",
         "productId": 16305939022168,
         "variantId": 59391622873432,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Samsung Galaxy Buds3 FE True Wireless Earbuds",
+        "productId": 16314877804888,
+        "variantId": 59423753371992,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Nintendo Switch 2",
+        "productId": 15190942450008,
+        "variantId": 55272488501592,
         "onHand": 0,
         "committed": 1,
         "demand": 1
@@ -270,6 +316,26 @@
         "product": "Apple iPhone 18 Pro Black 1TB",
         "productId": 16305939022168,
         "variantId": 59391622873432,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Samsung Galaxy Buds3 FE True Wireless Earbuds",
+        "productId": 16314877804888,
+        "variantId": 59423753371992,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Nintendo Switch 2",
+        "productId": 15190942450008,
+        "variantId": 55272488501592,
         "onHand": 0,
         "committed": 1,
         "incoming": 0,
