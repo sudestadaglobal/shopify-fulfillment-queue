@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T00:43:51.208Z",
+  "generatedAt": "2026-12-09T12:03:25.200Z",
   "summary": {
-    "totalUnfulfilled": 10,
+    "totalUnfulfilled": 11,
     "canFulfill": 0,
-    "blocked": 10
+    "blocked": 11
   },
   "fulfillableOrders": [],
   "blockedOrders": [
@@ -156,6 +156,21 @@
           "needed": 1
         }
       ]
+    },
+    {
+      "id": 12892326625624,
+      "name": "#4502",
+      "customerName": "Maximilian Milota",
+      "createdAt": "2026-12-09T12:41:28+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "BANPRESTO Dragon Ball Super Goku Black Clearise Figure",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
     }
   ],
   "stockAlerts": {
@@ -236,6 +251,14 @@
         "product": "Nintendo Switch 2",
         "productId": 15190942450008,
         "variantId": 55272488501592,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "BANPRESTO Dragon Ball Super Goku Black Clearise Figure",
+        "productId": 16320050889048,
+        "variantId": 59438303543640,
         "onHand": 0,
         "committed": 1,
         "demand": 1
@@ -336,6 +359,16 @@
         "product": "Nintendo Switch 2",
         "productId": 15190942450008,
         "variantId": 55272488501592,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "BANPRESTO Dragon Ball Super Goku Black Clearise Figure",
+        "productId": 16320050889048,
+        "variantId": 59438303543640,
         "onHand": 0,
         "committed": 1,
         "incoming": 0,
