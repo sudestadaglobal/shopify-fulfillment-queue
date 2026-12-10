@@ -1,11 +1,24 @@
 {
-  "generatedAt": "2026-12-09T12:03:25.200Z",
+  "generatedAt": "2026-12-10T03:08:27.242Z",
   "summary": {
-    "totalUnfulfilled": 11,
-    "canFulfill": 0,
-    "blocked": 11
+    "totalUnfulfilled": 16,
+    "canFulfill": 2,
+    "blocked": 14
   },
-  "fulfillableOrders": [],
+  "fulfillableOrders": [
+    {
+      "id": 12892524740952,
+      "name": "#4506",
+      "createdAt": "2026-12-09T13:48:54+01:00",
+      "itemCount": 1
+    },
+    {
+      "id": 12893223780696,
+      "name": "#4507",
+      "createdAt": "2026-12-09T17:38:39+01:00",
+      "itemCount": 1
+    }
+  ],
   "blockedOrders": [
     {
       "id": 12848595140952,
@@ -171,6 +184,57 @@
           "needed": 1
         }
       ]
+    },
+    {
+      "id": 12892448096600,
+      "name": "#4503",
+      "customerName": "oliver åkervall",
+      "createdAt": "2026-12-09T13:22:56+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "Logitech Yeti GX Black USB Gaming Microphone",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
+    },
+    {
+      "id": 12892468445528,
+      "name": "#4504",
+      "customerName": "Jordy De smit",
+      "createdAt": "2026-12-09T13:30:00+01:00",
+      "itemCount": 2,
+      "reasons": [
+        {
+          "product": "JAZWARES Pokémon Squirtle Plush Toy",
+          "reason": "Insufficient stock",
+          "stock": -2,
+          "needed": 1
+        },
+        {
+          "product": "JAZWARES Pokémon Pikachu Plush Toy",
+          "reason": "Insufficient stock",
+          "stock": -1,
+          "needed": 1
+        }
+      ]
+    },
+    {
+      "id": 12892511142232,
+      "name": "#4505",
+      "customerName": "The Anh Nguyen",
+      "createdAt": "2026-12-09T13:44:44+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "Loungefly x Disney Stitch Holiday Backpack",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
     }
   ],
   "stockAlerts": {
@@ -262,15 +326,83 @@
         "onHand": 0,
         "committed": 1,
         "demand": 1
+      },
+      {
+        "product": "Logitech Yeti GX Black USB Gaming Microphone",
+        "productId": 16320292487512,
+        "variantId": 59438990164312,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "JAZWARES Pokémon Squirtle Plush Toy",
+        "productId": 15517392273752,
+        "variantId": 56402175787352,
+        "onHand": -2,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "JAZWARES Pokémon Pikachu Plush Toy",
+        "productId": 15482556776792,
+        "variantId": 56313139757400,
+        "onHand": -1,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Loungefly x Disney Stitch Holiday Backpack",
+        "productId": 16320397902168,
+        "variantId": 59439253061976,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "RØDE PodMic XLR Broadcast Microphone",
+        "productId": 15858041553240,
+        "variantId": 57644560318808,
+        "onHand": 1,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "PSA 10 FA/M GARDEVOIR EX XY RADIANT COLLECTION",
+        "productId": 16285544218968,
+        "variantId": 59305214476632,
+        "onHand": 1,
+        "committed": 1,
+        "demand": 1
       }
     ],
     "demandExceedsStock": [
+      {
+        "product": "JAZWARES Pokémon Squirtle Plush Toy",
+        "productId": 15517392273752,
+        "variantId": 56402175787352,
+        "onHand": -2,
+        "committed": 1,
+        "incoming": 0,
+        "available": -3,
+        "shortfall": 3
+      },
       {
         "product": "Apple iPad (2025) 11\" 256 GB Wi‑Fi Silver",
         "productId": 15742390337880,
         "variantId": 57232830890328,
         "onHand": 0,
         "committed": 2,
+        "incoming": 0,
+        "available": -2,
+        "shortfall": 2
+      },
+      {
+        "product": "JAZWARES Pokémon Pikachu Plush Toy",
+        "productId": 15482556776792,
+        "variantId": 56313139757400,
+        "onHand": -1,
+        "committed": 1,
         "incoming": 0,
         "available": -2,
         "shortfall": 2
@@ -369,6 +501,26 @@
         "product": "BANPRESTO Dragon Ball Super Goku Black Clearise Figure",
         "productId": 16320050889048,
         "variantId": 59438303543640,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Logitech Yeti GX Black USB Gaming Microphone",
+        "productId": 16320292487512,
+        "variantId": 59438990164312,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Loungefly x Disney Stitch Holiday Backpack",
+        "productId": 16320397902168,
+        "variantId": 59439253061976,
         "onHand": 0,
         "committed": 1,
         "incoming": 0,
