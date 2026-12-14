@@ -1,11 +1,41 @@
 {
-  "generatedAt": "2026-12-13T22:53:34.702Z",
+  "generatedAt": "2026-12-14T10:34:47.338Z",
   "summary": {
     "totalUnfulfilled": 15,
-    "canFulfill": 1,
-    "blocked": 14
+    "canFulfill": 6,
+    "blocked": 9
   },
   "fulfillableOrders": [
+    {
+      "id": 12862819696984,
+      "name": "#4493",
+      "createdAt": "2026-11-30T15:44:43+01:00",
+      "itemCount": 1
+    },
+    {
+      "id": 12885250900312,
+      "name": "#4497",
+      "createdAt": "2026-12-07T02:03:06+01:00",
+      "itemCount": 1
+    },
+    {
+      "id": 12885268300120,
+      "name": "#4498",
+      "createdAt": "2026-12-07T02:09:05+01:00",
+      "itemCount": 1
+    },
+    {
+      "id": 12889967657304,
+      "name": "#4500",
+      "createdAt": "2026-12-08T16:34:16+01:00",
+      "itemCount": 1
+    },
+    {
+      "id": 12892448096600,
+      "name": "#4503",
+      "createdAt": "2026-12-09T13:22:56+01:00",
+      "itemCount": 1
+    },
     {
       "id": 12892524740952,
       "name": "#4506",
@@ -23,21 +53,6 @@
       "reasons": [
         {
           "product": "Nintendo The Legend of Zelda Link Hylian Shield",
-          "reason": "Insufficient stock",
-          "stock": 0,
-          "needed": 1
-        }
-      ]
-    },
-    {
-      "id": 12862819696984,
-      "name": "#4493",
-      "customerName": "ROBERT O'HARA",
-      "createdAt": "2026-11-30T15:44:43+01:00",
-      "itemCount": 1,
-      "reasons": [
-        {
-          "product": "Samsung Galaxy Buds3 FE",
           "reason": "Insufficient stock",
           "stock": 0,
           "needed": 1
@@ -90,36 +105,6 @@
       ]
     },
     {
-      "id": 12885250900312,
-      "name": "#4497",
-      "customerName": "Tijs Vanden Berghe",
-      "createdAt": "2026-12-07T02:03:06+01:00",
-      "itemCount": 1,
-      "reasons": [
-        {
-          "product": "SteelSeries QcK Performance - Speed Mousepad",
-          "reason": "Insufficient stock",
-          "stock": 0,
-          "needed": 1
-        }
-      ]
-    },
-    {
-      "id": 12885268300120,
-      "name": "#4498",
-      "customerName": "Dean Zipp",
-      "createdAt": "2026-12-07T02:09:05+01:00",
-      "itemCount": 1,
-      "reasons": [
-        {
-          "product": "Corsair VOID MAX Wireless v2 Headset",
-          "reason": "Insufficient stock",
-          "stock": 0,
-          "needed": 1
-        }
-      ]
-    },
-    {
       "id": 12885284553048,
       "name": "#4499",
       "customerName": "Mia Mückter",
@@ -128,21 +113,6 @@
       "reasons": [
         {
           "product": "Apple iPhone 18 Pro Black 1TB",
-          "reason": "Insufficient stock",
-          "stock": 0,
-          "needed": 1
-        }
-      ]
-    },
-    {
-      "id": 12889967657304,
-      "name": "#4500",
-      "customerName": "oliver åkervall",
-      "createdAt": "2026-12-08T16:34:16+01:00",
-      "itemCount": 1,
-      "reasons": [
-        {
-          "product": "Samsung Galaxy Buds3 FE True Wireless Earbuds",
           "reason": "Insufficient stock",
           "stock": 0,
           "needed": 1
@@ -173,21 +143,6 @@
       "reasons": [
         {
           "product": "BANPRESTO Dragon Ball Super Goku Black Clearise Figure",
-          "reason": "Insufficient stock",
-          "stock": 0,
-          "needed": 1
-        }
-      ]
-    },
-    {
-      "id": 12892448096600,
-      "name": "#4503",
-      "customerName": "oliver åkervall",
-      "createdAt": "2026-12-09T13:22:56+01:00",
-      "itemCount": 1,
-      "reasons": [
-        {
-          "product": "Logitech Yeti GX Black USB Gaming Microphone",
           "reason": "Insufficient stock",
           "stock": 0,
           "needed": 1
@@ -245,7 +200,7 @@
         "product": "Samsung Galaxy Buds3 FE",
         "productId": 16284905374040,
         "variantId": 59299414311256,
-        "onHand": 0,
+        "onHand": 1,
         "committed": 1,
         "demand": 1
       },
@@ -277,7 +232,7 @@
         "product": "SteelSeries QcK Performance - Speed Mousepad",
         "productId": 15624755183960,
         "variantId": 56783057846616,
-        "onHand": 0,
+        "onHand": 1,
         "committed": 1,
         "demand": 1
       },
@@ -285,7 +240,7 @@
         "product": "Corsair VOID MAX Wireless v2 Headset",
         "productId": 15572758135128,
         "variantId": 56576367395160,
-        "onHand": 0,
+        "onHand": 1,
         "committed": 1,
         "demand": 1
       },
@@ -301,7 +256,7 @@
         "product": "Samsung Galaxy Buds3 FE True Wireless Earbuds",
         "productId": 16314877804888,
         "variantId": 59423753371992,
-        "onHand": 0,
+        "onHand": 1,
         "committed": 1,
         "demand": 1
       },
@@ -325,7 +280,7 @@
         "product": "Logitech Yeti GX Black USB Gaming Microphone",
         "productId": 16320292487512,
         "variantId": 59438990164312,
-        "onHand": 0,
+        "onHand": 1,
         "committed": 1,
         "demand": 1
       },
@@ -404,16 +359,6 @@
         "shortfall": 1
       },
       {
-        "product": "Samsung Galaxy Buds3 FE",
-        "productId": 16284905374040,
-        "variantId": 59299414311256,
-        "onHand": 0,
-        "committed": 1,
-        "incoming": 0,
-        "available": -1,
-        "shortfall": 1
-      },
-      {
         "product": "Apple Watch Series 12 Light Gold",
         "productId": 16284975563096,
         "variantId": 59299718234456,
@@ -434,39 +379,9 @@
         "shortfall": 1
       },
       {
-        "product": "SteelSeries QcK Performance - Speed Mousepad",
-        "productId": 15624755183960,
-        "variantId": 56783057846616,
-        "onHand": 0,
-        "committed": 1,
-        "incoming": 0,
-        "available": -1,
-        "shortfall": 1
-      },
-      {
-        "product": "Corsair VOID MAX Wireless v2 Headset",
-        "productId": 15572758135128,
-        "variantId": 56576367395160,
-        "onHand": 0,
-        "committed": 1,
-        "incoming": 0,
-        "available": -1,
-        "shortfall": 1
-      },
-      {
         "product": "Apple iPhone 18 Pro Black 1TB",
         "productId": 16305939022168,
         "variantId": 59391622873432,
-        "onHand": 0,
-        "committed": 1,
-        "incoming": 0,
-        "available": -1,
-        "shortfall": 1
-      },
-      {
-        "product": "Samsung Galaxy Buds3 FE True Wireless Earbuds",
-        "productId": 16314877804888,
-        "variantId": 59423753371992,
         "onHand": 0,
         "committed": 1,
         "incoming": 0,
@@ -487,16 +402,6 @@
         "product": "BANPRESTO Dragon Ball Super Goku Black Clearise Figure",
         "productId": 16320050889048,
         "variantId": 59438303543640,
-        "onHand": 0,
-        "committed": 1,
-        "incoming": 0,
-        "available": -1,
-        "shortfall": 1
-      },
-      {
-        "product": "Logitech Yeti GX Black USB Gaming Microphone",
-        "productId": 16320292487512,
-        "variantId": 59438990164312,
         "onHand": 0,
         "committed": 1,
         "incoming": 0,
