@@ -1,48 +1,11 @@
 {
-  "generatedAt": "2026-12-14T10:34:47.338Z",
+  "generatedAt": "2026-12-15T07:59:43.948Z",
   "summary": {
-    "totalUnfulfilled": 15,
-    "canFulfill": 6,
-    "blocked": 9
+    "totalUnfulfilled": 7,
+    "canFulfill": 0,
+    "blocked": 7
   },
-  "fulfillableOrders": [
-    {
-      "id": 12862819696984,
-      "name": "#4493",
-      "createdAt": "2026-11-30T15:44:43+01:00",
-      "itemCount": 1
-    },
-    {
-      "id": 12885250900312,
-      "name": "#4497",
-      "createdAt": "2026-12-07T02:03:06+01:00",
-      "itemCount": 1
-    },
-    {
-      "id": 12885268300120,
-      "name": "#4498",
-      "createdAt": "2026-12-07T02:09:05+01:00",
-      "itemCount": 1
-    },
-    {
-      "id": 12889967657304,
-      "name": "#4500",
-      "createdAt": "2026-12-08T16:34:16+01:00",
-      "itemCount": 1
-    },
-    {
-      "id": 12892448096600,
-      "name": "#4503",
-      "createdAt": "2026-12-09T13:22:56+01:00",
-      "itemCount": 1
-    },
-    {
-      "id": 12892524740952,
-      "name": "#4506",
-      "createdAt": "2026-12-09T13:48:54+01:00",
-      "itemCount": 1
-    }
-  ],
+  "fulfillableOrders": [],
   "blockedOrders": [
     {
       "id": 12848595140952,
@@ -60,51 +23,6 @@
       ]
     },
     {
-      "id": 12862860460376,
-      "name": "#4494",
-      "customerName": "keenan hollingsworth",
-      "createdAt": "2026-11-30T15:55:58+01:00",
-      "itemCount": 1,
-      "reasons": [
-        {
-          "product": "Apple Watch Series 12 Light Gold",
-          "reason": "Insufficient stock",
-          "stock": 0,
-          "needed": 1
-        }
-      ]
-    },
-    {
-      "id": 12863542427992,
-      "name": "#4495",
-      "customerName": "Julian Mayerl",
-      "createdAt": "2026-11-30T18:57:21+01:00",
-      "itemCount": 1,
-      "reasons": [
-        {
-          "product": "Elgato Facecam 4K Black Webcam",
-          "reason": "Insufficient stock",
-          "stock": 0,
-          "needed": 1
-        }
-      ]
-    },
-    {
-      "id": 12866859598168,
-      "name": "#4496",
-      "customerName": "Christoph Lehmann",
-      "createdAt": "2026-12-01T15:14:14+01:00",
-      "itemCount": 1,
-      "reasons": [
-        {
-          "product": "Apple iPad (2025) 11\" 256 GB Wi‑Fi Silver",
-          "reason": "Insufficient stock",
-          "stock": 0,
-          "needed": 2
-        }
-      ]
-    },
-    {
       "id": 12885284553048,
       "name": "#4499",
       "customerName": "Mia Mückter",
@@ -113,21 +31,6 @@
       "reasons": [
         {
           "product": "Apple iPhone 18 Pro Black 1TB",
-          "reason": "Insufficient stock",
-          "stock": 0,
-          "needed": 1
-        }
-      ]
-    },
-    {
-      "id": 12891178926424,
-      "name": "#4501",
-      "customerName": "Selim Seh",
-      "createdAt": "2026-12-08T23:47:55+01:00",
-      "itemCount": 1,
-      "reasons": [
-        {
-          "product": "Nintendo Switch 2",
           "reason": "Insufficient stock",
           "stock": 0,
           "needed": 1
@@ -184,6 +87,36 @@
           "needed": 1
         }
       ]
+    },
+    {
+      "id": 12912856432984,
+      "name": "#4508",
+      "customerName": "Erik Marmander",
+      "createdAt": "2026-12-14T14:11:04+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "ASUS ROG Swift PG27AQWP-W 26.5\" Gaming Monitor White",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
+    },
+    {
+      "id": 12913672388952,
+      "name": "#4509",
+      "customerName": "Alexander Nordlinder",
+      "createdAt": "2026-12-14T18:34:23+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "Apple iPad Air 11\" M4 Blue 256GB",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
     }
   ],
   "stockAlerts": {
@@ -197,73 +130,9 @@
         "demand": 1
       },
       {
-        "product": "Samsung Galaxy Buds3 FE",
-        "productId": 16284905374040,
-        "variantId": 59299414311256,
-        "onHand": 1,
-        "committed": 1,
-        "demand": 1
-      },
-      {
-        "product": "Apple Watch Series 12 Light Gold",
-        "productId": 16284975563096,
-        "variantId": 59299718234456,
-        "onHand": 0,
-        "committed": 1,
-        "demand": 1
-      },
-      {
-        "product": "Elgato Facecam 4K Black Webcam",
-        "productId": 16285354688856,
-        "variantId": 59303224050008,
-        "onHand": 0,
-        "committed": 1,
-        "demand": 1
-      },
-      {
-        "product": "Apple iPad (2025) 11\" 256 GB Wi‑Fi Silver",
-        "productId": 15742390337880,
-        "variantId": 57232830890328,
-        "onHand": 0,
-        "committed": 2,
-        "demand": 2
-      },
-      {
-        "product": "SteelSeries QcK Performance - Speed Mousepad",
-        "productId": 15624755183960,
-        "variantId": 56783057846616,
-        "onHand": 1,
-        "committed": 1,
-        "demand": 1
-      },
-      {
-        "product": "Corsair VOID MAX Wireless v2 Headset",
-        "productId": 15572758135128,
-        "variantId": 56576367395160,
-        "onHand": 1,
-        "committed": 1,
-        "demand": 1
-      },
-      {
         "product": "Apple iPhone 18 Pro Black 1TB",
         "productId": 16305939022168,
         "variantId": 59391622873432,
-        "onHand": 0,
-        "committed": 1,
-        "demand": 1
-      },
-      {
-        "product": "Samsung Galaxy Buds3 FE True Wireless Earbuds",
-        "productId": 16314877804888,
-        "variantId": 59423753371992,
-        "onHand": 1,
-        "committed": 1,
-        "demand": 1
-      },
-      {
-        "product": "Nintendo Switch 2",
-        "productId": 15190942450008,
-        "variantId": 55272488501592,
         "onHand": 0,
         "committed": 1,
         "demand": 1
@@ -273,14 +142,6 @@
         "productId": 16320050889048,
         "variantId": 59438303543640,
         "onHand": 0,
-        "committed": 1,
-        "demand": 1
-      },
-      {
-        "product": "Logitech Yeti GX Black USB Gaming Microphone",
-        "productId": 16320292487512,
-        "variantId": 59438990164312,
-        "onHand": 1,
         "committed": 1,
         "demand": 1
       },
@@ -309,10 +170,18 @@
         "demand": 1
       },
       {
-        "product": "RØDE PodMic XLR Broadcast Microphone",
-        "productId": 15858041553240,
-        "variantId": 57644560318808,
-        "onHand": 1,
+        "product": "ASUS ROG Swift PG27AQWP-W 26.5\" Gaming Monitor White",
+        "productId": 16337063706968,
+        "variantId": 59525921079640,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Apple iPad Air 11\" M4 Blue 256GB",
+        "productId": 16314938851672,
+        "variantId": 59423974883672,
+        "onHand": 0,
         "committed": 1,
         "demand": 1
       }
@@ -329,16 +198,6 @@
         "shortfall": 3
       },
       {
-        "product": "Apple iPad (2025) 11\" 256 GB Wi‑Fi Silver",
-        "productId": 15742390337880,
-        "variantId": 57232830890328,
-        "onHand": 0,
-        "committed": 2,
-        "incoming": 0,
-        "available": -2,
-        "shortfall": 2
-      },
-      {
         "product": "JAZWARES Pokémon Pikachu Plush Toy",
         "productId": 15482556776792,
         "variantId": 56313139757400,
@@ -359,39 +218,9 @@
         "shortfall": 1
       },
       {
-        "product": "Apple Watch Series 12 Light Gold",
-        "productId": 16284975563096,
-        "variantId": 59299718234456,
-        "onHand": 0,
-        "committed": 1,
-        "incoming": 0,
-        "available": -1,
-        "shortfall": 1
-      },
-      {
-        "product": "Elgato Facecam 4K Black Webcam",
-        "productId": 16285354688856,
-        "variantId": 59303224050008,
-        "onHand": 0,
-        "committed": 1,
-        "incoming": 0,
-        "available": -1,
-        "shortfall": 1
-      },
-      {
         "product": "Apple iPhone 18 Pro Black 1TB",
         "productId": 16305939022168,
         "variantId": 59391622873432,
-        "onHand": 0,
-        "committed": 1,
-        "incoming": 0,
-        "available": -1,
-        "shortfall": 1
-      },
-      {
-        "product": "Nintendo Switch 2",
-        "productId": 15190942450008,
-        "variantId": 55272488501592,
         "onHand": 0,
         "committed": 1,
         "incoming": 0,
@@ -412,6 +241,26 @@
         "product": "Loungefly x Disney Stitch Holiday Backpack",
         "productId": 16320397902168,
         "variantId": 59439253061976,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "ASUS ROG Swift PG27AQWP-W 26.5\" Gaming Monitor White",
+        "productId": 16337063706968,
+        "variantId": 59525921079640,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Apple iPad Air 11\" M4 Blue 256GB",
+        "productId": 16314938851672,
+        "variantId": 59423974883672,
         "onHand": 0,
         "committed": 1,
         "incoming": 0,
