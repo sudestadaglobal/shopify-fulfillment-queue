@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T06:24:25.826Z",
+  "generatedAt": "2026-12-21T15:59:04.497Z",
   "summary": {
-    "totalUnfulfilled": 4,
+    "totalUnfulfilled": 5,
     "canFulfill": 0,
-    "blocked": 4
+    "blocked": 5
   },
   "fulfillableOrders": [],
   "blockedOrders": [
@@ -66,6 +66,21 @@
           "needed": 1
         }
       ]
+    },
+    {
+      "id": 12933400723800,
+      "name": "#4511",
+      "customerName": "Lars Merkel",
+      "createdAt": "2026-12-21T16:42:10+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "Apple AirPods Pro 3",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
     }
   ],
   "stockAlerts": {
@@ -98,6 +113,14 @@
         "product": "JAZWARES Pokémon Charmander Plush Toy",
         "productId": 15481486999896,
         "variantId": 56310975955288,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Apple AirPods Pro 3",
+        "productId": 15338563338584,
+        "variantId": 55853592019288,
         "onHand": 0,
         "committed": 1,
         "demand": 1
@@ -138,6 +161,16 @@
         "product": "JAZWARES Pokémon Charmander Plush Toy",
         "productId": 15481486999896,
         "variantId": 56310975955288,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Apple AirPods Pro 3",
+        "productId": 15338563338584,
+        "variantId": 55853592019288,
         "onHand": 0,
         "committed": 1,
         "incoming": 0,
