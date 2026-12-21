@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:59:04.497Z",
+  "generatedAt": "2026-12-21T22:56:42.705Z",
   "summary": {
     "totalUnfulfilled": 5,
     "canFulfill": 0,
@@ -53,21 +53,6 @@
       ]
     },
     {
-      "id": 12916915110232,
-      "name": "#4510",
-      "customerName": "David Puente Campos",
-      "createdAt": "2026-12-15T18:33:34+01:00",
-      "itemCount": 1,
-      "reasons": [
-        {
-          "product": "JAZWARES Pokémon Charmander Plush Toy",
-          "reason": "Insufficient stock",
-          "stock": 0,
-          "needed": 1
-        }
-      ]
-    },
-    {
       "id": 12933400723800,
       "name": "#4511",
       "customerName": "Lars Merkel",
@@ -76,6 +61,21 @@
       "reasons": [
         {
           "product": "Apple AirPods Pro 3",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
+    },
+    {
+      "id": 12933447778648,
+      "name": "#4512",
+      "customerName": "Shaun Obyrne",
+      "createdAt": "2026-12-21T17:02:17+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "Razer 300 Pro HC Wired Headset Cosmic Purple",
           "reason": "Insufficient stock",
           "stock": 0,
           "needed": 1
@@ -110,17 +110,17 @@
         "demand": 1
       },
       {
-        "product": "JAZWARES Pokémon Charmander Plush Toy",
-        "productId": 15481486999896,
-        "variantId": 56310975955288,
+        "product": "Apple AirPods Pro 3",
+        "productId": 15338563338584,
+        "variantId": 55853592019288,
         "onHand": 0,
         "committed": 1,
         "demand": 1
       },
       {
-        "product": "Apple AirPods Pro 3",
-        "productId": 15338563338584,
-        "variantId": 55853592019288,
+        "product": "Razer 300 Pro HC Wired Headset Cosmic Purple",
+        "productId": 16361705144664,
+        "variantId": 59668595999064,
         "onHand": 0,
         "committed": 1,
         "demand": 1
@@ -158,9 +158,9 @@
         "shortfall": 1
       },
       {
-        "product": "JAZWARES Pokémon Charmander Plush Toy",
-        "productId": 15481486999896,
-        "variantId": 56310975955288,
+        "product": "Apple AirPods Pro 3",
+        "productId": 15338563338584,
+        "variantId": 55853592019288,
         "onHand": 0,
         "committed": 1,
         "incoming": 0,
@@ -168,9 +168,9 @@
         "shortfall": 1
       },
       {
-        "product": "Apple AirPods Pro 3",
-        "productId": 15338563338584,
-        "variantId": 55853592019288,
+        "product": "Razer 300 Pro HC Wired Headset Cosmic Purple",
+        "productId": 16361705144664,
+        "variantId": 59668595999064,
         "onHand": 0,
         "committed": 1,
         "incoming": 0,
