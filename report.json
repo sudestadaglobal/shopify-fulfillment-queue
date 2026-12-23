@@ -1,27 +1,37 @@
 {
-  "generatedAt": "2026-12-23T10:26:01.568Z",
+  "generatedAt": "2026-12-23T17:30:15.177Z",
   "summary": {
     "totalUnfulfilled": 6,
-    "canFulfill": 0,
-    "blocked": 6
+    "canFulfill": 4,
+    "blocked": 2
   },
-  "fulfillableOrders": [],
-  "blockedOrders": [
+  "fulfillableOrders": [
     {
       "id": 12848595140952,
       "name": "#4492",
-      "customerName": "fernando queipo de llano de aguilera",
       "createdAt": "2026-11-27T15:51:53+01:00",
-      "itemCount": 1,
-      "reasons": [
-        {
-          "product": "Nintendo The Legend of Zelda Link Hylian Shield",
-          "reason": "Insufficient stock",
-          "stock": 0,
-          "needed": 1
-        }
-      ]
+      "itemCount": 1
     },
+    {
+      "id": 12913672388952,
+      "name": "#4509",
+      "createdAt": "2026-12-14T18:34:23+01:00",
+      "itemCount": 1
+    },
+    {
+      "id": 12933400723800,
+      "name": "#4511",
+      "createdAt": "2026-12-21T16:42:10+01:00",
+      "itemCount": 1
+    },
+    {
+      "id": 12933447778648,
+      "name": "#4512",
+      "createdAt": "2026-12-21T17:02:17+01:00",
+      "itemCount": 1
+    }
+  ],
+  "blockedOrders": [
     {
       "id": 12912856432984,
       "name": "#4508",
@@ -31,51 +41,6 @@
       "reasons": [
         {
           "product": "ASUS ROG Swift PG27AQWP-W 26.5\" Gaming Monitor White",
-          "reason": "Insufficient stock",
-          "stock": 0,
-          "needed": 1
-        }
-      ]
-    },
-    {
-      "id": 12913672388952,
-      "name": "#4509",
-      "customerName": "Alexander Nordlinder",
-      "createdAt": "2026-12-14T18:34:23+01:00",
-      "itemCount": 1,
-      "reasons": [
-        {
-          "product": "Apple iPad Air 11\" M4 Blue 256GB",
-          "reason": "Insufficient stock",
-          "stock": 0,
-          "needed": 1
-        }
-      ]
-    },
-    {
-      "id": 12933400723800,
-      "name": "#4511",
-      "customerName": "Lars Merkel",
-      "createdAt": "2026-12-21T16:42:10+01:00",
-      "itemCount": 1,
-      "reasons": [
-        {
-          "product": "Apple AirPods Pro 3",
-          "reason": "Insufficient stock",
-          "stock": 0,
-          "needed": 1
-        }
-      ]
-    },
-    {
-      "id": 12933447778648,
-      "name": "#4512",
-      "customerName": "Shaun Obyrne",
-      "createdAt": "2026-12-21T17:02:17+01:00",
-      "itemCount": 1,
-      "reasons": [
-        {
-          "product": "Razer 300 Pro HC Wired Headset Cosmic Purple",
           "reason": "Insufficient stock",
           "stock": 0,
           "needed": 1
@@ -104,7 +69,7 @@
         "product": "Nintendo The Legend of Zelda Link Hylian Shield",
         "productId": 16279444554072,
         "variantId": 59275735695704,
-        "onHand": 0,
+        "onHand": 1,
         "committed": 1,
         "demand": 1
       },
@@ -120,7 +85,7 @@
         "product": "Apple iPad Air 11\" M4 Blue 256GB",
         "productId": 16314938851672,
         "variantId": 59423974883672,
-        "onHand": 0,
+        "onHand": 1,
         "committed": 1,
         "demand": 1
       },
@@ -128,7 +93,7 @@
         "product": "Apple AirPods Pro 3",
         "productId": 15338563338584,
         "variantId": 55853592019288,
-        "onHand": 0,
+        "onHand": 1,
         "committed": 1,
         "demand": 1
       },
@@ -136,7 +101,7 @@
         "product": "Razer 300 Pro HC Wired Headset Cosmic Purple",
         "productId": 16361705144664,
         "variantId": 59668595999064,
-        "onHand": 0,
+        "onHand": 1,
         "committed": 1,
         "demand": 1
       },
@@ -151,49 +116,9 @@
     ],
     "demandExceedsStock": [
       {
-        "product": "Nintendo The Legend of Zelda Link Hylian Shield",
-        "productId": 16279444554072,
-        "variantId": 59275735695704,
-        "onHand": 0,
-        "committed": 1,
-        "incoming": 0,
-        "available": -1,
-        "shortfall": 1
-      },
-      {
         "product": "ASUS ROG Swift PG27AQWP-W 26.5\" Gaming Monitor White",
         "productId": 16337063706968,
         "variantId": 59525921079640,
-        "onHand": 0,
-        "committed": 1,
-        "incoming": 0,
-        "available": -1,
-        "shortfall": 1
-      },
-      {
-        "product": "Apple iPad Air 11\" M4 Blue 256GB",
-        "productId": 16314938851672,
-        "variantId": 59423974883672,
-        "onHand": 0,
-        "committed": 1,
-        "incoming": 0,
-        "available": -1,
-        "shortfall": 1
-      },
-      {
-        "product": "Apple AirPods Pro 3",
-        "productId": 15338563338584,
-        "variantId": 55853592019288,
-        "onHand": 0,
-        "committed": 1,
-        "incoming": 0,
-        "available": -1,
-        "shortfall": 1
-      },
-      {
-        "product": "Razer 300 Pro HC Wired Headset Cosmic Purple",
-        "productId": 16361705144664,
-        "variantId": 59668595999064,
         "onHand": 0,
         "committed": 1,
         "incoming": 0,
