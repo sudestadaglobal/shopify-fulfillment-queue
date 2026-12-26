@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25T21:52:52.634Z",
+  "generatedAt": "2026-12-26T02:06:41.785Z",
   "summary": {
-    "totalUnfulfilled": 2,
+    "totalUnfulfilled": 4,
     "canFulfill": 0,
-    "blocked": 2
+    "blocked": 4
   },
   "fulfillableOrders": [],
   "blockedOrders": [
@@ -36,6 +36,54 @@
           "needed": 1
         }
       ]
+    },
+    {
+      "id": 12941447725400,
+      "name": "#4514",
+      "customerName": "patrick gill",
+      "createdAt": "2026-12-26T01:09:31+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "Logitech Yeti GX Black USB Gaming Microphone",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
+    },
+    {
+      "id": 12941454311768,
+      "name": "#4515",
+      "customerName": "Isak Rybecker",
+      "createdAt": "2026-12-26T01:20:31+01:00",
+      "itemCount": 4,
+      "reasons": [
+        {
+          "product": "Logitech Pro X3 Superstrike Wireless Gaming Mouse Black",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        },
+        {
+          "product": "Logitech Astro A50 X Wireless Gaming Headset",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        },
+        {
+          "product": "Sony PlayStation 5 Slim Blu-ray Edition (EU Plug)",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        },
+        {
+          "product": "Google Pixel 11 Pro XL Obsidian 512GB",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
     }
   ],
   "stockAlerts": {
@@ -52,6 +100,46 @@
         "product": "Lego The Lord of the Rings: Balrog Book Nook Set #10367",
         "productId": 16364456771928,
         "variantId": 59687772520792,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Logitech Yeti GX Black USB Gaming Microphone",
+        "productId": 16320292487512,
+        "variantId": 59438990164312,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Logitech Pro X3 Superstrike Wireless Gaming Mouse Black",
+        "productId": 16371333497176,
+        "variantId": 59719833092440,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Logitech Astro A50 X Wireless Gaming Headset",
+        "productId": 16371332448600,
+        "variantId": 59719824245080,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Sony PlayStation 5 Slim Blu-ray Edition (EU Plug)",
+        "productId": 16371357155672,
+        "variantId": 59719999652184,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Google Pixel 11 Pro XL Obsidian 512GB",
+        "productId": 16371332251992,
+        "variantId": 59719822344536,
         "onHand": 0,
         "committed": 1,
         "demand": 1
@@ -72,6 +160,56 @@
         "product": "Lego The Lord of the Rings: Balrog Book Nook Set #10367",
         "productId": 16364456771928,
         "variantId": 59687772520792,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Logitech Yeti GX Black USB Gaming Microphone",
+        "productId": 16320292487512,
+        "variantId": 59438990164312,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Logitech Pro X3 Superstrike Wireless Gaming Mouse Black",
+        "productId": 16371333497176,
+        "variantId": 59719833092440,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Logitech Astro A50 X Wireless Gaming Headset",
+        "productId": 16371332448600,
+        "variantId": 59719824245080,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Sony PlayStation 5 Slim Blu-ray Edition (EU Plug)",
+        "productId": 16371357155672,
+        "variantId": 59719999652184,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Google Pixel 11 Pro XL Obsidian 512GB",
+        "productId": 16371332251992,
+        "variantId": 59719822344536,
         "onHand": 0,
         "committed": 1,
         "incoming": 0,
