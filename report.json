@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T08:12:29.154Z",
+  "generatedAt": "2026-12-28T19:10:49.796Z",
   "summary": {
-    "totalUnfulfilled": 4,
+    "totalUnfulfilled": 8,
     "canFulfill": 0,
-    "blocked": 4
+    "blocked": 8
   },
   "fulfillableOrders": [],
   "blockedOrders": [
@@ -84,6 +84,66 @@
           "needed": 1
         }
       ]
+    },
+    {
+      "id": 12945616503128,
+      "name": "#4516",
+      "customerName": "Cody Hoffman",
+      "createdAt": "2026-12-28T13:03:53+01:00",
+      "itemCount": 6,
+      "reasons": [
+        {
+          "product": "Latias & Latios GX (TEU 190)",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
+    },
+    {
+      "id": 12945833984344,
+      "name": "#4517",
+      "customerName": "Isak Rybecker",
+      "createdAt": "2026-12-28T14:48:38+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "Samsung OLED S85H TV",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
+    },
+    {
+      "id": 12945915183448,
+      "name": "#4518",
+      "customerName": "Dennis Furkert",
+      "createdAt": "2026-12-28T15:27:51+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "Logitech Astro A50 X Wireless Gaming Headset",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
+    },
+    {
+      "id": 12945958109528,
+      "name": "#4519",
+      "customerName": "Matias Suvanto",
+      "createdAt": "2026-12-28T15:47:47+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "Razer DeathAdder V4 PRO Wireless Gaming Mouse Black",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
     }
   ],
   "stockAlerts": {
@@ -125,8 +185,8 @@
         "productId": 16371332448600,
         "variantId": 59719824245080,
         "onHand": 0,
-        "committed": 1,
-        "demand": 1
+        "committed": 2,
+        "demand": 2
       },
       {
         "product": "Sony PlayStation 5 Slim Blu-ray Edition (EU Plug)",
@@ -143,9 +203,83 @@
         "onHand": 0,
         "committed": 1,
         "demand": 1
+      },
+      {
+        "product": "Sword & Shield Charizard Collection Box 16 pack (English)",
+        "productId": 16300938559832,
+        "variantId": 59370975920472,
+        "onHand": 1,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "116764 Scarlet & Violet Destined Rivals Kangaskhan 3 Booster Pack Blister (English) — 3 Booster pack, 1 card / Multicolor",
+        "productId": 15641523323224,
+        "variantId": 56849676075352,
+        "onHand": 1,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "116774 Scarlet & Violet Destined Rivals Team Rocket's Mewtwo ex Box 4 Booster Pack (English) — 4 booster pack / Multicolor",
+        "productId": 15641523126616,
+        "variantId": 56849669620056,
+        "onHand": 1,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "131608 The Best Vol. 2 One Piece Premium Booster Box 20 Premium Booster Packs (English) — 20 Booster Packs / Multicolor",
+        "productId": 15641340117336,
+        "variantId": 56849299636568,
+        "onHand": 1,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Latias & Latios GX (TEU 190)",
+        "productId": 16300913131864,
+        "variantId": 59370896654680,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "125940 Mega Dragonite ex - MEGA Dream ex 250/193 NM (Japanese) — 250/193, Near-Mint / Secret Rare",
+        "productId": 15641387172184,
+        "variantId": 56849458135384,
+        "onHand": 1,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Samsung OLED S85H TV",
+        "productId": 16375291183448,
+        "variantId": 59743278170456,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
+      },
+      {
+        "product": "Razer DeathAdder V4 PRO Wireless Gaming Mouse Black",
+        "productId": 16375368548696,
+        "variantId": 59743719981400,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
       }
     ],
     "demandExceedsStock": [
+      {
+        "product": "Logitech Astro A50 X Wireless Gaming Headset",
+        "productId": 16371332448600,
+        "variantId": 59719824245080,
+        "onHand": 0,
+        "committed": 2,
+        "incoming": 0,
+        "available": -2,
+        "shortfall": 2
+      },
       {
         "product": "ASUS ROG Swift PG27AQWP-W 26.5\" Gaming Monitor White",
         "productId": 16337063706968,
@@ -187,16 +321,6 @@
         "shortfall": 1
       },
       {
-        "product": "Logitech Astro A50 X Wireless Gaming Headset",
-        "productId": 16371332448600,
-        "variantId": 59719824245080,
-        "onHand": 0,
-        "committed": 1,
-        "incoming": 0,
-        "available": -1,
-        "shortfall": 1
-      },
-      {
         "product": "Sony PlayStation 5 Slim Blu-ray Edition (EU Plug)",
         "productId": 16371357155672,
         "variantId": 59719999652184,
@@ -210,6 +334,26 @@
         "product": "Google Pixel 11 Pro XL Obsidian 512GB",
         "productId": 16371332251992,
         "variantId": 59719822344536,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Samsung OLED S85H TV",
+        "productId": 16375291183448,
+        "variantId": 59743278170456,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Razer DeathAdder V4 PRO Wireless Gaming Mouse Black",
+        "productId": 16375368548696,
+        "variantId": 59743719981400,
         "onHand": 0,
         "committed": 1,
         "incoming": 0,
