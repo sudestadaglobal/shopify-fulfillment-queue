@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29T09:56:04.223Z",
+  "generatedAt": "2026-12-29T17:49:44.950Z",
   "summary": {
-    "totalUnfulfilled": 7,
+    "totalUnfulfilled": 8,
     "canFulfill": 0,
-    "blocked": 7
+    "blocked": 8
   },
   "fulfillableOrders": [],
   "blockedOrders": [
@@ -129,6 +129,21 @@
           "needed": 1
         }
       ]
+    },
+    {
+      "id": 12947706970456,
+      "name": "#4520",
+      "customerName": "Lucas Sundberg",
+      "createdAt": "2026-12-29T14:07:56+01:00",
+      "itemCount": 1,
+      "reasons": [
+        {
+          "product": "Logitech G515 LIGHTSPEED TKL Wireless Gaming Keyboard Black (Nordic Layout)",
+          "reason": "Insufficient stock",
+          "stock": 0,
+          "needed": 1
+        }
+      ]
     }
   ],
   "stockAlerts": {
@@ -244,6 +259,14 @@
         "onHand": 0,
         "committed": 1,
         "demand": 1
+      },
+      {
+        "product": "Logitech G515 LIGHTSPEED TKL Wireless Gaming Keyboard Black (Nordic Layout)",
+        "productId": 16377327026520,
+        "variantId": 59755440898392,
+        "onHand": 0,
+        "committed": 1,
+        "demand": 1
       }
     ],
     "demandExceedsStock": [
@@ -321,6 +344,16 @@
         "product": "Razer DeathAdder V4 PRO Wireless Gaming Mouse Black",
         "productId": 16375368548696,
         "variantId": 59743719981400,
+        "onHand": 0,
+        "committed": 1,
+        "incoming": 0,
+        "available": -1,
+        "shortfall": 1
+      },
+      {
+        "product": "Logitech G515 LIGHTSPEED TKL Wireless Gaming Keyboard Black (Nordic Layout)",
+        "productId": 16377327026520,
+        "variantId": 59755440898392,
         "onHand": 0,
         "committed": 1,
         "incoming": 0,
